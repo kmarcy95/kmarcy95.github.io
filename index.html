@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#f6f2eb">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="media.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -55,76 +56,34 @@
     </div>
   </section>
 
-  <!-- Workspace showcase -->
+  <!-- Workspace: video + picture grid -->
   <section class="section" id="workspace" aria-labelledby="ws-title">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Workspace</p>
-        <h2 id="ws-title">One workspace, four views</h2>
-        <p class="section-sub">Switch between the Floor, Roster, Planner and Notes. Every screenshot is the real Atrium app.</p>
-      </div>
-
-      <div class="tabs" role="tablist" aria-label="Atrium workspace views">
-        <button class="tab" role="tab" id="tab-floor" aria-controls="panel-floor" aria-selected="true" tabindex="0">Meeting Floor</button>
-        <button class="tab" role="tab" id="tab-roster" aria-controls="panel-roster" aria-selected="false" tabindex="-1">Roster <span class="tab-count">10 agents</span></button>
-        <button class="tab" role="tab" id="tab-planner" aria-controls="panel-planner" aria-selected="false" tabindex="-1">Planner</button>
-        <button class="tab" role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" tabindex="-1">Notes</button>
-      </div>
-
-      <div class="panel" role="tabpanel" id="panel-floor" aria-labelledby="tab-floor" tabindex="0">
-        <div class="panel-copy">
-          <h3>Meeting Floor</h3>
-          <p>Start on the Floor. In Guest mode, try a sample meeting or sign in to create and save your own. Explore the office or watch the 21-second tour.</p>
-          <ul class="chips"><li>Guest mode</li><li>Try a demo</li><li>Watch tour · 0:21</li></ul>
+    <div class="wrap o2">
+      <div class="o2-left">
+        <p class="eyebrow">Watch</p>
+        <h2 id="ws-title">Watch Atrium in action</h2>
+        <p class="section-sub">A 20-second promo that walks through the Floor, a team meeting, the Roster, Notes and Planner.</p>
+        <div style="margin-top:26px">
+        <div class="player o2-player">
+          <video class="o2-video" controls playsinline preload="metadata" poster="assets/poster-decision.png" aria-label="Atrium promo video, 20 seconds">
+            <source src="assets/atrium-promo-v3.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+          </video>
         </div>
-        <figure class="shot">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/floor-mobile.png" width="390" height="844">
-            <img src="assets/floor-desktop.png" width="1440" height="900" alt="Atrium Meeting floor with the Guest mode banner, Office and Watch tour controls, and the Meet the team cards." loading="lazy">
-          </picture>
-        </figure>
-      </div>
-
-      <div class="panel" role="tabpanel" id="panel-roster" aria-labelledby="tab-roster" tabindex="0" hidden>
-        <div class="panel-copy">
-          <h3>Roster · 10 agents</h3>
-          <p>Meet your agents. Each of the ten has a role, from Chair and Strategist to Researcher, Systems engineer and Chief of staff.</p>
-          <ul class="chips"><li>Red Sun · Chair</li><li>Helix · Strategist</li><li>Sable · Researcher</li><li>Juniper · Chief of staff</li></ul>
         </div>
-        <figure class="shot">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/roster-mobile.png" width="390" height="844">
-            <img src="assets/roster-desktop.png" width="1440" height="933" alt="Atrium Roster page listing the ten agents under Meet the team, each with a role and a one-line description." loading="lazy">
-          </picture>
-        </figure>
       </div>
-
-      <div class="panel" role="tabpanel" id="panel-planner" aria-labelledby="tab-planner" tabindex="0" hidden>
-        <div class="panel-copy">
-          <h3>Planner</h3>
-          <p>Schedule meetings on a week or month calendar, see your agenda, and capture action items in My tasks, from scratch or from a meeting transcript. The Decision log sits alongside.</p>
-          <ul class="chips"><li>Schedule meeting</li><li>Agenda</li><li>My tasks</li><li>Decision log</li></ul>
+      <div class="o2-right">
+        <div class="o2-copy">
+          <p class="eyebrow">Pictures</p>
+          <h2>Every view, up close</h2>
+          <p class="section-sub">Real screenshots of the four Atrium views.</p>
         </div>
-        <figure class="shot">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/planner-mobile.png" width="390" height="844">
-            <img src="assets/planner-desktop.png" width="1440" height="900" alt="Atrium Planner with the December 2026 week calendar, agenda, My tasks panel and Decision log." loading="lazy">
-          </picture>
-        </figure>
-      </div>
-
-      <div class="panel" role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" tabindex="0" hidden>
-        <div class="panel-copy">
-          <h3>Notes</h3>
-          <p>Keep a notebook and meeting notes in one place. Jot a quick note, search and filter by type, pin what matters, and open the Decision log or Agent memory.</p>
-          <ul class="chips"><li>Quick note</li><li>Meeting notes</li><li>Decision log</li><li>Agent memory</li></ul>
+        <div class="o2-grid">
+          <figure style="margin:0"><div class="frame"><picture><img src="assets/floor-desktop.png" alt="Atrium Meeting Floor screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Meeting Floor</h3><span>Guest mode, Try a demo, Watch tour</span></figcaption></figure>
+          <figure style="margin:0"><div class="frame"><picture><img src="assets/roster-desktop.png" alt="Atrium Roster screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Roster</h3><span>Ten agents, each with a role</span></figcaption></figure>
+          <figure style="margin:0"><div class="frame"><picture><img src="assets/planner-desktop.png" alt="Atrium Planner screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Planner</h3><span>Calendar, agenda, tasks, decisions</span></figcaption></figure>
+          <figure style="margin:0"><div class="frame"><picture><img src="assets/notes-desktop.png" alt="Atrium Notes screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Notes</h3><span>Notebook, meeting notes, memory</span></figcaption></figure>
         </div>
-        <figure class="shot">
-          <picture>
-            <source media="(max-width: 640px)" srcset="assets/notes-mobile.png" width="390" height="844">
-            <img src="assets/notes-desktop.png" width="1440" height="900" alt="Atrium Notes with the Quick note box, search, type filters, and Notebook, Meeting notes, Decision log and Agent memory tabs." loading="lazy">
-          </picture>
-        </figure>
       </div>
     </div>
   </section>
