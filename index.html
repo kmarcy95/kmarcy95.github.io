@@ -2,173 +2,178 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atrium · Bring your AI team into one room</title>
-<meta name="description" content="Atrium is a meeting floor for your AI team: meet on the Floor, see your 10-agent roster, plan meetings and tasks, and keep notes and decisions.">
-<meta name="theme-color" content="#f6f2eb">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atrium · Bring a team of agents into one room</title>
+<meta name="description" content="Bring a team of agents into one room. Run a guided discussion, capture decisions and plan your next step.">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="media.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav-inner">
+<header class="site-head">
+  <div class="container head-row">
     <a class="brand" href="#top" aria-label="Atrium home">
-      <img src="assets/atrium-mark.png" width="36" height="37" alt="">
-      <span>Atrium</span>
+      <img class="brand-mark" src="assets/atrium-mark.png" width="48" height="48" alt="">
+      <span class="brand-wordmark">Atrium</span>
     </a>
-    <nav class="nav-links" aria-label="Page sections">
-      <a href="#overview">Overview</a>
-      <a href="#workspace">Workspace</a>
+    <nav class="pill-nav" aria-label="Page sections">
+      <a href="#roster" aria-current="page">Roster</a>
+      <a href="#views">Views</a>
       <a href="#team">Team</a>
-      <a href="#launch">Launch</a>
+      <a href="#watch">Watch</a>
     </nav>
-    <a class="btn btn-primary btn-nav" href="https://atrium-f206.apps.grok.bot" target="_blank" rel="noopener">Launch Atrium</a>
+    <a class="btn btn-white head-cta" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster" target="_blank" rel="noopener">Open Atrium</a>
   </div>
 </header>
 
-<main id="main">
-  <!-- Hero -->
-  <section class="hero" id="overview" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <div class="hero-head">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Atrium · Meeting floor</p>
-          <h1 id="hero-title">Bring your AI team into one room</h1>
-        </div>
-        <div class="hero-side">
-        <p class="lede">Meet with your AI team on the Floor, get to know your 10-agent roster, and keep meetings, tasks, notes and decisions together in one workspace.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://atrium-f206.apps.grok.bot" target="_blank" rel="noopener">Launch Atrium</a>
-          <a class="btn btn-secondary" href="#workspace">Explore the workspace</a>
-        </div>
-        <p class="hero-note">Try a sample meeting in Guest mode, or sign in to create and save your own.</p>
-        </div>
-      </div>
-      <figure class="hero-visual">
-        <picture>
-          <source media="(max-width: 640px)" srcset="assets/floor-mobile.png" width="390" height="844">
-          <img src="assets/floor-desktop.png" width="1440" height="900" alt="Atrium Meeting floor: the black top bar with Floor, Roster, Planner, Notes, History and Memberships, the Guest mode banner “Meeting floor” with Try a demo and Sign in with ChatGPT, Office and Watch tour controls, and the Meet the team cards." fetchpriority="high">
-        </picture>
-      </figure>
-    </div>
-  </section>
+<main id="main" class="container">
+  <span id="top"></span>
 
-  <!-- Workspace: video + picture grid -->
-  <section class="section" id="workspace" aria-labelledby="ws-title">
-    <div class="wrap o2">
-      <div class="o2-left">
-        <p class="eyebrow">Watch</p>
-        <h2 id="ws-title">Watch Atrium in action</h2>
-        <p class="section-sub">A 20-second promo that walks through the Floor, a team meeting, the Roster, Notes and Planner.</p>
-        <div style="margin-top:26px">
-        <div class="player o2-player">
-          <video class="o2-video" controls playsinline preload="metadata" poster="assets/poster-decision.png" aria-label="Atrium promo video, 20 seconds">
-            <source src="assets/atrium-promo-v3.mp4" type="video/mp4">
-            Your browser does not support embedded video.
-          </video>
-        </div>
-        </div>
-      </div>
-      <div class="o2-right">
-        <div class="o2-copy">
-          <p class="eyebrow">Pictures</p>
-          <h2>Every view, up close</h2>
-          <p class="section-sub">Real screenshots of the four Atrium views.</p>
-        </div>
-        <div class="o2-grid">
-          <figure style="margin:0"><div class="frame"><picture><img src="assets/floor-desktop.png" alt="Atrium Meeting Floor screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Meeting Floor</h3><span>Guest mode, Try a demo, Watch tour</span></figcaption></figure>
-          <figure style="margin:0"><div class="frame"><picture><img src="assets/roster-desktop.png" alt="Atrium Roster screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Roster</h3><span>Ten agents, each with a role</span></figcaption></figure>
-          <figure style="margin:0"><div class="frame"><picture><img src="assets/planner-desktop.png" alt="Atrium Planner screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Planner</h3><span>Calendar, agenda, tasks, decisions</span></figcaption></figure>
-          <figure style="margin:0"><div class="frame"><picture><img src="assets/notes-desktop.png" alt="Atrium Notes screen." loading="lazy"></picture></div><figcaption class="gal-cap"><h3>Notes</h3><span>Notebook, meeting notes, memory</span></figcaption></figure>
-        </div>
+  <!-- Hero: mirrors the live Roster cover -->
+  <section class="cover" id="roster" aria-labelledby="hero-title">
+    <div class="cover-art" aria-hidden="true"><img src="assets/band-roster.webp" width="1254" height="314" alt="" fetchpriority="high"></div>
+    <div class="cover-copy">
+      <p class="cover-kicker">Roster · Meet your agents</p>
+      <h1 id="hero-title">Bring a team of agents into one room</h1>
+      <p class="cover-sub">Run a guided discussion, capture decisions and plan your next step.</p>
+      <div class="cta-row">
+        <a class="btn btn-white" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster" target="_blank" rel="noopener">Open Atrium</a>
+        <a class="btn btn-glass" href="#views">See every view</a>
       </div>
     </div>
   </section>
 
-  <!-- How it works -->
-  <section class="section section-alt" id="how" aria-labelledby="how-title">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">How it works</p>
-        <h2 id="how-title">How Atrium works</h2>
-      </div>
-      <ol class="steps">
-        <li class="card step">
-          <span class="step-num" aria-hidden="true">1</span>
-          <h3>Enter the Floor</h3>
-          <p>Open the Meeting floor and try a sample meeting in Guest mode, or sign in to create and save your own.</p>
-        </li>
-        <li class="card step">
-          <span class="step-num" aria-hidden="true">2</span>
-          <h3>Meet with your roster</h3>
-          <p>Work with your ten agents, each with a clear role, from the Chair who turns debate into a decision to the Researcher who asks for evidence.</p>
-        </li>
-        <li class="card step">
-          <span class="step-num" aria-hidden="true">3</span>
-          <h3>Capture tasks &amp; decisions</h3>
-          <p>Turn the meeting into action items in Planner, notes in Notes, and a record in the Decision log.</p>
-        </li>
-      </ol>
+  <!-- Personal workspace strip, same as the live Roster -->
+  <section class="strip" aria-labelledby="ws-strip-title">
+    <div>
+      <h2 class="strip-title" id="ws-strip-title">Your personal workspace</h2>
+      <p>Sign in to create rooms, customize agents and keep meeting notes.</p>
     </div>
+    <a class="btn btn-green" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster" target="_blank" rel="noopener">Open Atrium</a>
+  </section>
+
+  <!-- Views showcase -->
+  <section class="block" id="views" aria-labelledby="views-title">
+    <div class="block-head">
+      <h2 id="views-title">Every view, up close</h2>
+      <p>Real screenshots of the live Atrium app on desktop and phone.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Atrium views">
+      <button role="tab" id="tab-floor" aria-controls="panel-floor" aria-selected="true">Floor</button>
+      <button role="tab" id="tab-roster" aria-controls="panel-roster" aria-selected="false" tabindex="-1">Roster</button>
+      <button role="tab" id="tab-planner" aria-controls="panel-planner" aria-selected="false" tabindex="-1">Planner</button>
+      <button role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" tabindex="-1">Notes</button>
+      <button role="tab" id="tab-history" aria-controls="panel-history" aria-selected="false" tabindex="-1">History</button>
+      <button role="tab" id="tab-memberships" aria-controls="panel-memberships" aria-selected="false" tabindex="-1">Memberships</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="panel-floor" aria-labelledby="tab-floor">
+      <div class="panel-copy"><h3>Meeting floor</h3><p>Try a sample meeting or sign in to create and save your own. Guest mode offers Try a demo and Sign in with ChatGPT, plus Office and a 21-second Watch tour.</p><a class="text-link" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/" target="_blank" rel="noopener">Open the Meeting floor →</a></div>
+      <div class="shots">
+        <figure class="shot shot-desktop"><img src="assets/floor-desktop.png" width="1440" height="900" alt="Atrium Meeting floor on desktop: night office hero with Guest mode, Try a demo and Sign in with ChatGPT, Office and Watch tour shortcuts, and Meet the team." loading="lazy"></figure>
+        <figure class="shot shot-phone"><img src="assets/floor-mobile.png" width="390" height="2002" alt="Atrium Meeting floor on phone." loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-roster" aria-labelledby="tab-roster" hidden>
+      <div class="panel-copy"><h3>Roster</h3><p>Meet your agents: ten agents, each with a role, from the Chair to the Chief of staff.</p><a class="text-link" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster" target="_blank" rel="noopener">Open the Roster →</a></div>
+      <div class="shots">
+        <figure class="shot shot-desktop"><img src="assets/roster-desktop.png" width="1440" height="933" alt="Atrium Roster on desktop: the Roster cover, the personal workspace strip and the Meet the team cards." loading="lazy"></figure>
+        <figure class="shot shot-phone"><img src="assets/roster-mobile.png" width="390" height="1750" alt="Atrium Roster on phone." loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-planner" aria-labelledby="tab-planner" hidden>
+      <div class="panel-copy"><h3>Planner</h3><p>Schedule meetings on a week or month calendar, keep the agenda, track My tasks and open the Decision log.</p><a class="text-link" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=planner" target="_blank" rel="noopener">Open the Planner →</a></div>
+      <div class="shots">
+        <figure class="shot shot-desktop"><img src="assets/planner-desktop.png" width="1440" height="961" alt="Atrium Planner on desktop: calendar for December 2026, Agenda, My tasks and Decision log." loading="lazy"></figure>
+        <figure class="shot shot-phone"><img src="assets/planner-mobile.png" width="390" height="1422" alt="Atrium Planner on phone." loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" hidden>
+      <div class="panel-copy"><h3>Notes</h3><p>Notebook and Meeting notes, with Decision log and Agent memory, a Quick note box, search and filters.</p><a class="text-link" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=notes" target="_blank" rel="noopener">Open Notes →</a></div>
+      <div class="shots">
+        <figure class="shot shot-desktop"><img src="assets/notes-desktop.png" width="1440" height="997" alt="Atrium Notes on desktop: Notebook, Meeting notes, Decision log, Agent memory and Quick note." loading="lazy"></figure>
+        <figure class="shot shot-phone"><img src="assets/notes-mobile.png" width="390" height="1170" alt="Atrium Notes on phone." loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-history" aria-labelledby="tab-history" hidden>
+      <div class="panel-copy"><h3>History</h3><p>Your past meetings, with a shortcut back to the Meeting floor.</p><a class="text-link" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=history" target="_blank" rel="noopener">Open History →</a></div>
+      <div class="shots shots-single">
+        <figure class="shot shot-desktop"><img src="assets/history-desktop.png" width="1440" height="900" alt="Atrium History on desktop: Your past meetings." loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="panel" role="tabpanel" id="panel-memberships" aria-labelledby="tab-memberships" hidden>
+      <div class="panel-copy"><h3>Memberships</h3><p>Every tier is free during the demo, and you can switch anytime. The plans and prices shown in the app are fictional.</p><a class="text-link" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=memberships" target="_blank" rel="noopener">Open Memberships →</a></div>
+      <div class="shots shots-single">
+        <figure class="shot shot-desktop"><img src="assets/memberships-desktop.png" width="1440" height="900" alt="Atrium Memberships on desktop: Starter, Pro and Studio demo tiers." loading="lazy"></figure>
+      </div>
+    </div>
+    <p class="guest-note">Guest preview · Notes and tasks clear on refresh or sign-in.</p>
   </section>
 
   <!-- Team -->
-  <section class="section" id="team" aria-labelledby="team-title">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Team</p>
-        <h2 id="team-title">Meet the team</h2>
-        <p class="section-sub">Ten agents, each with a role on the Atrium roster.</p>
+  <section class="block" id="team" aria-labelledby="team-title">
+    <div class="block-head"><h2 id="team-title">Meet the team</h2></div>
+    <ul class="team">
+      <li class="agent"><img src="assets/agent-red-sun.png" width="44" height="44" alt="" loading="lazy"><div><strong>Red Sun · Chair</strong><p>Keeps the room focused and turns a debate into a decision.</p></div></li>
+      <li class="agent"><img src="assets/agent-aster.png" width="44" height="44" alt="" loading="lazy"><div><strong>Aster · Project lead</strong><p>Breaks a goal into practical steps and spots dependencies.</p></div></li>
+      <li class="agent"><img src="assets/agent-helix.png" width="44" height="44" alt="" loading="lazy"><div><strong>Helix · Strategist</strong><p>Checks that today’s choices support the longer-term goal.</p></div></li>
+      <li class="agent"><img src="assets/agent-sable.png" width="44" height="44" alt="" loading="lazy"><div><strong>Sable · Researcher</strong><p>Challenges assumptions and asks what evidence would change the plan.</p></div></li>
+      <li class="agent"><img src="assets/agent-vesper.png" width="44" height="44" alt="" loading="lazy"><div><strong>Vesper · Team lead</strong><p>Balances team capacity and makes trade-offs clear.</p></div></li>
+      <li class="agent"><img src="assets/agent-mara.png" width="44" height="44" alt="" loading="lazy"><div><strong>Mara Quinn · Operations lead</strong><p>Checks deadlines, handoffs and responsibilities.</p></div></li>
+      <li class="agent"><img src="assets/agent-nolan.png" width="44" height="44" alt="" loading="lazy"><div><strong>Nolan Ives · Systems engineer</strong><p>Finds the first broken connection and proposes a small, testable fix.</p></div></li>
+      <li class="agent"><img src="assets/agent-wren.png" width="44" height="44" alt="" loading="lazy"><div><strong>Wren · Performance analyst</strong><p>Checks sample size and progress against measurable goals.</p></div></li>
+      <li class="agent"><img src="assets/agent-pine.png" width="44" height="44" alt="" loading="lazy"><div><strong>Pine · Product designer</strong><p>Imagines alternatives and brings the customer’s perspective.</p></div></li>
+      <li class="agent"><img src="assets/agent-juniper.png" width="44" height="44" alt="" loading="lazy"><div><strong>Juniper · Chief of staff</strong><p>Prepares daily briefs and connects meetings with follow-up tasks.</p></div></li>
+    </ul>
+  </section>
+
+  <!-- Watch -->
+  <section class="block" id="watch" aria-labelledby="watch-title">
+    <div class="watch">
+      <div class="watch-copy">
+        <h2 id="watch-title">Watch Atrium in action</h2>
+        <p>A 20-second promo that walks through the Floor, a team meeting, the Roster, Notes and Planner.</p>
+        <a class="btn btn-green" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster" target="_blank" rel="noopener">Open Atrium</a>
       </div>
-      <ul class="team">
-        <li class="card agent"><img class="av-img" src="assets/agent-red-sun.png" width="44" height="44" alt="" loading="lazy"><div><h3>Red Sun <span>· Chair</span></h3><p>Keeps the room focused and turns a debate into a decision.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-aster.png" width="44" height="44" alt="" loading="lazy"><div><h3>Aster <span>· Project lead</span></h3><p>Breaks a goal into practical steps and spots dependencies.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-helix.png" width="44" height="44" alt="" loading="lazy"><div><h3>Helix <span>· Strategist</span></h3><p>Checks that today’s choices support the longer-term goal.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-sable.png" width="44" height="44" alt="" loading="lazy"><div><h3>Sable <span>· Researcher</span></h3><p>Challenges assumptions and asks what evidence would change the plan.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-vesper.png" width="44" height="44" alt="" loading="lazy"><div><h3>Vesper <span>· Team lead</span></h3><p>Balances team capacity and makes trade-offs clear.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-mara.png" width="44" height="44" alt="" loading="lazy"><div><h3>Mara Quinn <span>· Operations lead</span></h3><p>Checks deadlines, handoffs and responsibilities.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-nolan.png" width="44" height="44" alt="" loading="lazy"><div><h3>Nolan Ives <span>· Systems engineer</span></h3><p>Finds the first broken connection and proposes a small, testable fix.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-wren.png" width="44" height="44" alt="" loading="lazy"><div><h3>Wren <span>· Performance analyst</span></h3><p>Checks sample size and progress against measurable goals.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-pine.png" width="44" height="44" alt="" loading="lazy"><div><h3>Pine <span>· Product designer</span></h3><p>Imagines alternatives and brings the customer’s perspective.</p></div></li>
-        <li class="card agent"><img class="av-img" src="assets/agent-juniper.png" width="44" height="44" alt="" loading="lazy"><div><h3>Juniper <span>· Chief of staff</span></h3><p>Prepares daily briefs and connects meetings with follow-up tasks.</p></div></li>
-      </ul>
+      <div class="player">
+        <video controls playsinline preload="metadata" poster="assets/poster-decision.png" aria-label="Atrium promo video, 20 seconds">
+          <source src="assets/atrium-promo-v3.mp4" type="video/mp4">
+          Your browser does not support embedded video.
+        </video>
+      </div>
     </div>
   </section>
 
-  <!-- Guest mode CTA -->
-  <section class="section" id="launch" aria-labelledby="launch-title">
-    <div class="wrap">
-      <div class="banner">
-        <div class="banner-copy">
-          <p class="eyebrow eyebrow-light">Guest mode</p>
-          <h2 id="launch-title">Try a live demo in Guest&nbsp;mode</h2>
-          <p>Open a live demo as a guest, no sign-in needed to look around. Sign in with ChatGPT to create and save your own workspace. In Guest preview, notes and tasks clear on refresh or sign-in.</p>
-        </div>
-        <div class="cta-row banner-cta">
-          <a class="btn btn-light" href="https://atrium-f206.apps.grok.bot" target="_blank" rel="noopener">Launch Atrium</a>
-          <a class="btn btn-ghost-light" href="#workspace">See the workspace</a>
-        </div>
+  <!-- Closing cover -->
+  <section class="cover cover-close" id="launch" aria-labelledby="launch-title">
+    <div class="cover-art" aria-hidden="true"><img src="assets/band-history.webp" width="1254" height="314" alt="" loading="lazy"></div>
+    <div class="cover-copy">
+      <p class="cover-kicker">Guest mode</p>
+      <h2 id="launch-title">Try a sample meeting or sign in to create and save your own.</h2>
+      <div class="cta-row">
+        <a class="btn btn-white" href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster" target="_blank" rel="noopener">Open Atrium</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <div class="brand brand-footer">
-      <img src="assets/atrium-mark.png" width="28" height="28" alt="">
-      <span>Atrium</span>
-    </div>
-    <p>Atrium · hosted at <a href="https://kmarcy95.github.io/">kmarcy95.github.io</a></p>
+<footer class="site-foot">
+  <div class="container foot-row">
+    <a class="brand" href="#top" aria-label="Atrium home">
+      <img class="brand-mark" src="assets/atrium-mark.png" width="36" height="36" alt="">
+      <span class="brand-wordmark">Atrium</span>
+    </a>
     <nav aria-label="Footer">
-      <a href="#overview">Overview</a>
-      <a href="#workspace">Workspace</a>
+      <a href="#views">Views</a>
       <a href="#team">Team</a>
-      <a href="https://atrium-f206.apps.grok.bot" target="_blank" rel="noopener">Launch Atrium</a>
+      <a href="#watch">Watch</a>
+      <a href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster" target="_blank" rel="noopener">Open Atrium</a>
     </nav>
+    <p>Overview page for Atrium · <a href="https://kmarcy95.github.io/">kmarcy95.github.io</a></p>
   </div>
 </footer>
 

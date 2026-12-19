@@ -5,107 +5,109 @@
 <h1 align="center">Atrium</h1>
 
 <p align="center">
-  <b>Bring your AI team into one room</b>
+  <b>Bring a team of agents into one room</b>
 </p>
 
 <p align="center">
-  Meet with your AI team on the Floor, get to know your 10-agent roster, and keep meetings, tasks, notes and decisions together in one workspace.
+  Run a guided discussion, capture decisions and plan your next step.
 </p>
 
 <p align="center">
-  <a href="https://atrium-f206.apps.grok.bot"><img src="https://img.shields.io/badge/Launch_Atrium-open_the_app-245c4b?style=for-the-badge" alt="Launch Atrium"></a>
-  <a href="https://kmarcy95.github.io/"><img src="https://img.shields.io/badge/Atrium_page-kmarcy95.github.io-f6f2eb?style=for-the-badge&labelColor=245c4b" alt="Atrium page"></a>
+  <a href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster"><img src="https://img.shields.io/badge/Open_Atrium-Roster-245c4b?style=for-the-badge" alt="Open Atrium"></a>
+  <a href="https://kmarcy95.github.io/"><img src="https://img.shields.io/badge/Atrium_page-kmarcy95.github.io-f3f8f4?style=for-the-badge&labelColor=245c4b" alt="Atrium page"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/agents-10-245c4b" alt="10 agents">
-  <img src="https://img.shields.io/badge/Guest_mode-no_sign--in_to_look_around-245c4b" alt="Guest mode">
+  <img src="https://img.shields.io/badge/Guest_mode-try_a_sample_meeting-245c4b" alt="Guest mode">
   <img src="https://img.shields.io/badge/hosted_on-GitHub_Pages-245c4b" alt="Hosted on GitHub Pages">
 </p>
 
 ---
 
 <p align="center">
-  <img src="assets/floor-desktop.png" alt="Atrium Meeting Floor" width="100%">
+  <img src="assets/roster-desktop.png" alt="Atrium Roster: Meet your agents" width="100%">
 </p>
 
 ## Contents
 
 - [What is Atrium?](#what-is-atrium)
 - [Try it](#try-it)
-- [How Atrium works](#how-atrium-works)
-- [Watch Atrium in action](#watch-atrium-in-action)
 - [Screenshots](#screenshots)
 - [Meet the team](#meet-the-team)
+- [Watch Atrium in action](#watch-atrium-in-action)
 - [Project files](#project-files)
 
 ## What is Atrium?
 
-Atrium is a meeting workspace for working with an AI team. It brings four views together:
+Atrium brings a team of agents into one room. Its views are:
 
-| View | What you can do there |
-|------|-----------------------|
-| **Meeting Floor** | Meet with your AI team. Includes Guest mode, Try a demo and Watch tour. |
-| **Roster** | Get to know the ten agents, each with a role. |
-| **Planner** | Keep the calendar, agenda, tasks and decisions together. |
-| **Notes** | Keep a notebook, meeting notes and memory. |
+| View | What you see there |
+|------|--------------------|
+| **Floor** | Meeting floor. Guest mode: “Try a sample meeting or sign in to create and save your own.” Includes Try a demo, Sign in with ChatGPT, Office and a 21-second Watch tour. |
+| **Roster** | Meet your agents. |
+| **Planner** | Calendar (Week or Month), Schedule meeting, Agenda, My tasks and Decision log. |
+| **Notes** | Notebook, Meeting notes, Decision log, Agent memory and Quick note. |
+| **History** | Your past meetings. |
+| **Memberships** | Every tier is free during the demo. Switch anytime. The plans and prices shown are fictional. |
 
 ## Try it
 
-1. Open **[Atrium](https://atrium-f206.apps.grok.bot)**.
-2. Choose **Guest mode** to open a live demo. You don't need to sign in to look around.
-3. Try a sample meeting on the **Meeting Floor**.
-4. Sign in with ChatGPT when you want to create and save your own workspace.
+1. Open **[Atrium](https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster)**.
+2. On the **Meeting floor**, choose **Try a demo** to try a sample meeting in Guest mode.
+3. Open **Roster** to meet your agents.
+4. Use **Sign in with ChatGPT** to create and save your own workspace. The Roster describes it as: “Sign in to create rooms, customize agents and keep meeting notes.”
 
-> **Note:** In Guest preview, notes and tasks clear on refresh or sign-in.
+> **Note:** Guest preview · Notes and tasks clear on refresh or sign-in.
 
-To see the overview page for Atrium, with the promo video and screenshots, open **[kmarcy95.github.io](https://kmarcy95.github.io/)**.
-
-## How Atrium works
-
-1. **Enter the Floor.** Open the Meeting Floor and try a sample meeting in Guest mode, or sign in to create and save your own.
-2. **Meet with your roster.** Work with your ten agents, each with a clear role, from the Chair who turns debate into a decision to the Researcher who asks for evidence.
-3. **Capture tasks and decisions.** Turn the meeting into action items in Planner, notes in Notes, and a record in the Decision log.
-
-## Watch Atrium in action
-
-A 20-second promo that walks through the Floor, a team meeting, the Roster, Notes and Planner.
-
-<p align="center">
-  <a href="assets/atrium-promo-v3.mp4">
-    <img src="assets/poster-decision.png" alt="Play the Atrium promo video" width="300">
-  </a>
-</p>
-
-<p align="center">
-  <a href="assets/atrium-promo-v3.mp4"><b>▶ Watch the 20-second promo</b></a>
-</p>
+To see the overview page for Atrium, with screenshots of every view, the team and the promo video, open **[kmarcy95.github.io](https://kmarcy95.github.io/)**.
 
 ## Screenshots
 
-### Meeting Floor
+### Meeting floor
 
-Meet with your AI team. Includes Guest mode, Try a demo and Watch tour.
+Try a sample meeting or sign in to create and save your own.
 
-<img src="assets/floor-desktop.png" alt="Atrium Meeting Floor" width="100%">
+<img src="assets/floor-desktop.png" alt="Atrium Meeting floor" width="100%">
 
 ### Roster
 
-Get to know the ten agents, each with a role.
+Meet your agents.
 
 <img src="assets/roster-desktop.png" alt="Atrium Roster" width="100%">
 
 ### Planner
 
-Keep the calendar, agenda, tasks and decisions together.
+Calendar, agenda, tasks and decisions.
 
 <img src="assets/planner-desktop.png" alt="Atrium Planner" width="100%">
 
 ### Notes
 
-Keep a notebook, meeting notes and memory.
+Notebook, meeting notes, Decision log and Agent memory.
 
 <img src="assets/notes-desktop.png" alt="Atrium Notes" width="100%">
+
+### History
+
+Your past meetings.
+
+<img src="assets/history-desktop.png" alt="Atrium History" width="100%">
+
+### Memberships
+
+Every tier is free during the demo. Switch anytime.
+
+<img src="assets/memberships-desktop.png" alt="Atrium Memberships" width="100%">
+
+### Phone
+
+<p>
+  <img src="assets/floor-mobile.png" alt="Atrium Meeting floor on phone" width="24%">
+  <img src="assets/roster-mobile.png" alt="Atrium Roster on phone" width="24%">
+  <img src="assets/planner-mobile.png" alt="Atrium Planner on phone" width="24%">
+  <img src="assets/notes-mobile.png" alt="Atrium Notes on phone" width="24%">
+</p>
 
 ## Meet the team
 
@@ -124,21 +126,34 @@ Ten agents, each with a role on the Atrium roster.
 | <img src="assets/agent-pine.png" width="32"> **Pine** | Product designer | Imagines alternatives and brings the customer's perspective. |
 | <img src="assets/agent-juniper.png" width="32"> **Juniper** | Chief of staff | Prepares daily briefs and connects meetings with follow-up tasks. |
 
+## Watch Atrium in action
+
+A 20-second promo that walks through the Floor, a team meeting, the Roster, Notes and Planner.
+
+<p align="center">
+  <a href="assets/atrium-promo-v3.mp4">
+    <img src="assets/poster-decision.png" alt="Play the Atrium promo video" width="300">
+  </a>
+</p>
+
+<p align="center">
+  <a href="assets/atrium-promo-v3.mp4"><b>▶ Watch the 20-second promo</b></a>
+</p>
+
 ## Project files
 
 This repository holds the Atrium overview page that GitHub Pages publishes at [kmarcy95.github.io](https://kmarcy95.github.io/).
 
 - `index.html`: the overview page
-- `styles.css`: page styles
-- `media.css`: video and screenshot styles
-- `script.js`: page behavior
-- `assets/`: screenshots, agent images, logo and promo video
-
+- `styles.css`: page styles, matched to the live Atrium app
+- `media.css`: responsive and video styles
+- `script.js`: view tabs and navigation highlighting
+- `assets/`: screenshots, agent images, cover art, logo, DM Sans font and promo video
 
 To preview the overview page on your own computer, open `index.html` in a browser. No build step is needed.
 
 ---
 
 <p align="center">
-  <a href="https://atrium-f206.apps.grok.bot"><b>Launch Atrium →</b></a>
+  <a href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster"><b>Open Atrium →</b></a>
 </p>
