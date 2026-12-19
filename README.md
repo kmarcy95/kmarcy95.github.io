@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster"><img src="https://img.shields.io/badge/Open_Atrium-Roster-245c4b?style=for-the-badge" alt="Open Atrium"></a>
+  <a href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/"><img src="https://img.shields.io/badge/Open_Atrium-Meeting_floor-245c4b?style=for-the-badge" alt="Open Atrium"></a>
   <a href="https://kmarcy95.github.io/"><img src="https://img.shields.io/badge/Atrium_page-kmarcy95.github.io-f3f8f4?style=for-the-badge&labelColor=245c4b" alt="Atrium page"></a>
 </p>
 
@@ -26,7 +26,7 @@
 ---
 
 <p align="center">
-  <img src="assets/roster-desktop.png" alt="Atrium Roster: Meet your agents" width="100%">
+  <img src="assets/floor-desktop.png" alt="Atrium Meeting floor" width="100%">
 </p>
 
 ## Contents
@@ -53,7 +53,7 @@ Atrium brings a team of agents into one room. Its views are:
 
 ## Try it
 
-1. Open **[Atrium](https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster)**.
+1. Open **[Atrium](https://atrium-meeting-floor.reedycarat33.chatgpt.site/)**.
 2. On the **Meeting floor**, choose **Try a demo** to try a sample meeting in Guest mode.
 3. Open **Roster** to meet your agents.
 4. Use **Sign in with ChatGPT** to create and save your own workspace. The Roster describes it as: “Sign in to create rooms, customize agents and keep meeting notes.”
@@ -155,5 +155,5 @@ To preview the overview page on your own computer, open `index.html` in a browse
 ---
 
 <p align="center">
-  <a href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/?page=roster"><b>Open Atrium →</b></a>
+  <a href="https://atrium-meeting-floor.reedycarat33.chatgpt.site/"><b>Open Atrium →</b></a>
 </p>
